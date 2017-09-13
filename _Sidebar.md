@@ -1,5 +1,6 @@
 - Setup</Setup>
 - Config
+- Caching
 - Annotations
 - Working with responses
 - Examples
