@@ -1,7 +1,7 @@
-- Setup</Setup>
-- Config
-- Caching
-- Annotations
-- Working with responses
-- Research failing tests
-- Examples
+- [Setup](https://github.com/christian-draeger/page-content-tester/wiki/Setup)
+- [Config](https://github.com/christian-draeger/page-content-tester/wiki/Config)
+- [Caching](https://github.com/christian-draeger/page-content-tester/wiki/Caching)
+- [Annotations](https://github.com/christian-draeger/page-content-tester/wiki/Annotations)
+- [Working with responses](https://github.com/christian-draeger/page-content-tester/wiki/Working-with-responses)
+- [Research failing tests](https://github.com/christian-draeger/page-content-tester/wiki/Research-failing-tests)
+- [Examples](https://github.com/christian-draeger/page-content-tester/wiki/Examples)
